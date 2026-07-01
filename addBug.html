@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Create Bug</title>
+
+    <link rel="stylesheet" href="css/addBug.css">
+
+     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+
+<body>
+   
+    <div>
+        <nav id="NavBar">
+          <p>BUG MANAGEMENT SYSTEM</p>
+        </nav>
+    </div>
+
+    <div class="container">
+
+        <div id="headArea">
+              <h2>Create Bug</h2>
+              <a href="index.html"> Back to dashboard </a>
+        </div>
+      
+
+        <div class="form-group">
+
+            <label>Title</label>
+            <input type="text" id="txtTitle">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Description</label>
+            <textarea id="txtDescription"></textarea>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Severity</label>
+
+            <select id="ddlSeverity">
+
+                <option value="">Select</option>
+                <option value="Sev-1">Sev-1</option>
+                <option value="Sev-2">Sev-2</option>
+                <option value="Sev-3">Sev-3</option>
+                <option value="Sev-4">Sev-4</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Priority</label>
+
+            <select id="ddlPriority">
+
+                <option value="">Select</option>
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Status</label>
+
+            <select id="ddlStatus">
+
+                <option value="Open">Open</option>
+                <option value="Work In Progress">Work In Progress</option>
+                <option value="Hold">Hold</option>
+                <option value="Rejected">Rejected</option>
+                <option value="Closed">Closed</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Assigned To</label>
+
+            <input type="text" id="txtAssignedTo">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Created By</label>
+
+            <input type="text" id="txtCreatedBy">
+
+        </div>
+
+        <button id="btnSave">Create Bug</button>
+
+    </div>
+
+    <script src="js/addbug.js"></script>
+
+</body>
+
+</html>

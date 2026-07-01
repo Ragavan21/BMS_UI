@@ -1,0 +1,122 @@
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Update Bug Status</title>
+
+        <link rel="stylesheet" href="css/editbug.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    </head>
+
+    <body>
+
+        <div id="common_container">
+                <div class="container">
+            <button  id="deleteBtn" type="button" onclick="deleteBug()"> Delete Bug</button>
+
+            <h2>Update Bug Status</h2>
+
+            <input type="hidden" id="bugId">
+
+            <div class="form-group">
+                <label>Bug ID</label>
+                <input type="text" id="txtBugId" readonly>
+            </div>
+
+            <div class="form-group">
+                <label>Title</label>
+                <input type="text" id="txtTitle" readonly>
+            </div>
+
+            <div class="form-group">
+                <label>Description</label>
+                <textarea id="txtDescription" readonly></textarea>
+            </div>
+
+            <div class="row">
+
+                <div class="form-group">
+                    <label>Severity</label>
+                    <input type="text" id="txtSeverity" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label>Priority</label>
+                    <input type="text" id="txtPriority" readonly>
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="form-group">
+                    <label>Assigned To</label>
+                    <input type="text" id="txtAssignedTo" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label>Created By</label>
+                    <input type="text" id="txtCreatedBy" readonly>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label>Current Status</label>
+
+                <select id="ddlStatus">
+
+                    <option value="Open">Open</option>
+                    <option value="Work In Progress">Work In Progress</option>
+                    <option value="Hold">Hold</option>
+                    <option value="Rejected">Rejected</option>
+                    <option value="Closed">Closed</option>
+
+                </select>
+
+            </div>
+
+            <div class="button-group">
+
+                <button id="btnUpdate">Update Status</button>
+
+                <button type="button" onclick="window.location.href='index.html'" class="cancel">
+                    Cancel
+                </button>
+
+            </div>
+
+                </div>
+
+                <div class="comment_container">
+                        <div>
+                            <div class="form-group">
+                    <label>User ID</label>
+                    <input type="text" id="txtUserId" >
+                </div>
+
+                <div class="form-group">
+                    <label>Comment</label>
+                    <textarea id="txtComment" ></textarea>
+                </div>
+                            <button type="button" id="btnAddComment"> Add comment</button>
+                        </div>
+                    
+                    <h3>Comments</h3>
+                    <div id="commentsList">
+
+                    </div>
+                </div>
+        </div>
+
+    
+    
+
+        <script src="js/editbug.js"></script>
+
+    </body>
+
+    </html>

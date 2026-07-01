@@ -1,0 +1,59 @@
+
+#NavBar{
+    height: auto;
+    width: 100%;
+    background-color: blue;
+}
+
+#NavBar p{
+    font-weight: bold;
+    font-size: 18px;
+    padding: 20px;
+    color: white;
+}
+
+#headArea{
+    display: flex;
+    font-size: 18px;
+    justify-content: space-between;
+}
+
+.container{
+    width:90vw;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 6px gray;
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+label{
+
+    display:block;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input,textarea,select{
+    width:95%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#0b5ed7;
+}
